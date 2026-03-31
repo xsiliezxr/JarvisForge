@@ -1,0 +1,15 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "This is the backend for the JarvisForge. It's built using Node.js and Express.js",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [],
+  "author": "xsiliezxr",
+  "license": "MIT",
+  "packageManager": "pnpm@10.32.1"
+}
